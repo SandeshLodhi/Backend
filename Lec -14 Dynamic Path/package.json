@@ -1,0 +1,26 @@
+{
+  "name": "lecture--10-airbnb",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js & npm run tailwindcss",
+    "Sandesh": "nodemon app.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "body-parser": "^2.2.2",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1"
+  },
+  "keywords": []
+}
